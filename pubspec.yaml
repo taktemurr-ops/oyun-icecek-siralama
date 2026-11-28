@@ -16,7 +16,7 @@ dependencies:
   eslestirme_motoru:
     git:
       url: https://github.com/taktemurr-ops/eslestirme-motoru
-      ref: a9a82b4a258f748572fbd86516776c8588331c1b
+      ref: 64358801e32d2def542e64cd8d49aac27e81de8c
 
 dev_dependencies:
   flutter_test:
